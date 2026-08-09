@@ -51,22 +51,26 @@ export const Header = () => {
         {/* Brand & Mission MET */}
         <div className="flex items-center gap-4">
           <div className="flex items-center gap-3">
-            <div className="relative flex items-center justify-center w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-600 via-blue-600 to-indigo-600 shadow-[0_0_15px_rgba(0,243,255,0.4)] border border-cyan-400/50">
-              <Zap className="w-6 h-6 text-cyan-200 animate-pulse" />
-              <div className="absolute -inset-1 rounded-xl bg-cyan-400/20 blur-sm -z-10" />
+            <div className="relative flex items-center justify-center h-12 rounded-xl bg-slate-900/80 p-1 border border-cyan-400/40 shadow-[0_0_20px_rgba(0,243,255,0.25)]">
+              <img
+                src="/logo.png"
+                alt="Mythri AI Logo"
+                className="h-10 w-auto object-contain drop-shadow-[0_0_10px_rgba(0,243,255,0.6)]"
+              />
             </div>
             <div>
               <div className="flex items-center gap-2">
                 <h1 className="text-xl font-extrabold tracking-wider bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-blue-200 to-indigo-300">
-                  MYTHRI <span className="text-cyan-400 font-mono">AI</span>
+                  MYTHRI AI
                 </h1>
-                <span className="px-2 py-0.5 text-[10px] font-mono font-bold uppercase rounded bg-cyan-950/80 text-cyan-400 border border-cyan-500/40">
-                  v3.2 ONBOARD
+                <span className="px-2 py-0.5 text-[10px] font-mono font-bold rounded-full bg-cyan-950 text-cyan-400 border border-cyan-500/40 shadow-sm">
+                  ISRO / NASA SPEC
                 </span>
               </div>
-              <p className="text-xs text-slate-400 font-mono flex items-center gap-2">
-                <span className="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-                {telemetry.spacecraftName} • MET: <span className="text-cyan-300 font-bold">{formatMET(telemetry.missionTimeSeconds)}</span>
+              <p className="text-[11px] text-cyan-300/80 font-mono tracking-wider flex items-center gap-2">
+                <span>{telemetry.spacecraftName}</span>
+                <span className="text-slate-600">•</span>
+                <span className="text-amber-400 font-bold">{formatMET(telemetry.missionTimeSeconds)}</span>
               </p>
             </div>
           </div>
