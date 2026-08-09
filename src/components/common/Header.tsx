@@ -51,11 +51,11 @@ export const Header = () => {
         {/* Brand & Mission MET */}
         <div className="flex items-center gap-4">
           <div className="flex items-center gap-3">
-            <div className="relative flex items-center justify-center h-12 rounded-xl bg-slate-900/80 p-1 border border-cyan-400/40 shadow-[0_0_20px_rgba(0,243,255,0.25)]">
+            <div className="relative flex items-center justify-center w-12 h-12 rounded-full bg-slate-950 p-0.5 border-2 border-cyan-400/60 shadow-[0_0_20px_rgba(0,243,255,0.4)] overflow-hidden">
               <img
                 src="/logo.png"
-                alt="Mythri AI Logo"
-                className="h-10 w-auto object-contain drop-shadow-[0_0_10px_rgba(0,243,255,0.6)]"
+                alt="Mythri AI Emblem"
+                className="w-full h-full object-cover rounded-full drop-shadow-[0_0_8px_rgba(0,243,255,0.8)]"
               />
             </div>
             <div>

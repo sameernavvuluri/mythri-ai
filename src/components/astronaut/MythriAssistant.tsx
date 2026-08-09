@@ -154,8 +154,8 @@ export const MythriAssistant = () => {
               className={`flex gap-3 ${msg.sender === 'user' ? 'justify-end' : 'justify-start'}`}
             >
               {msg.sender === 'mythri' && (
-                <div className="w-7 h-7 rounded-lg bg-slate-900 border border-cyan-500/50 flex items-center justify-center p-0.5 shrink-0 shadow-[0_0_10px_rgba(0,243,255,0.3)]">
-                  <img src="/logo.png" alt="Mythri AI" className="w-full h-full object-contain" />
+                <div className="w-8 h-8 rounded-full bg-slate-950 border border-cyan-400/60 p-0.5 overflow-hidden shrink-0 shadow-[0_0_12px_rgba(0,243,255,0.4)]">
+                  <img src="/logo.png" alt="Mythri AI" className="w-full h-full object-cover rounded-full" />
                 </div>
               )}
               <div
